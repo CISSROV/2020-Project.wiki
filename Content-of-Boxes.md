@@ -1,0 +1,45 @@
+## Box 1
+- 2x Arduino Mega
+- Arduino DC power jack
+- 3x Raspberry Pi
+- 2x Sabertooth
+- Sabertooth with heat sinks
+- Arduino
+- 4x Voltage Regulators
+- Jumper cables & Header pins
+- Misc Electronics & Gyro
+- Servos
+- Alligator Clips
+- Alligator Jumper leads
+- Temperature Sensor
+- Through Connectors
+- Web Cam
+- Ethernet cable
+- Flexible ethernet cable
+- Raspberry Pi Power Supply
+- 2x USB to bend USB micro
+- Raspberry Pi Zero
+- Heat Shrink
+- Ethernet Jacks
+- ASUS Router 220V power supply
+- LEDs
+- Copper crimp connectors
+- Blue Robotics ESCs
+- Fuses & Fuse Holders
+- Box of Heat Shrink
+- Mini ROV motors & motor controllers
+- O-Rings
+- Rubber bands
+- Valves
+- 5V Regulator
+
+## Box 2
+- Epoxy
+- Power Cord
+- USB Endoscope
+- Epoxied Sabertooth with Heat Sinks
+- Dremel Charge Station
+- Xbox Controller
+- Misc (long) bolts
+- TV power cable & HDMI cable
+- TV stand

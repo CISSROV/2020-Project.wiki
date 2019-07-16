@@ -1,3 +1,11 @@
+# Quick Startup
+For easy startup, flash the ROV_startup.ino file onto an Arduino Micro or Leonardo and plug it into surface pi.
+It will pretend to be a keyboard and enter all the required bash commands necessary to start the ROV.  
+  
+[ROV_startup.ino](../../blob/master/code/core/ROV_startup/ROV_startup.ino)  
+  
+Steps 7-10 must still be done manually
+
 # Startup
 1. start up server in new terminal window -> `python3 ~/server2020.py`
 2. start up surface client in new terminal window -> `python3 ~/surface2020.py`

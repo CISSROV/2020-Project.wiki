@@ -14,7 +14,7 @@
 If steps 5 and 9 are a problem (i.e. the code is not running properly), check both the log files in `/var/log/MATE/` and `/var/www/scripts/nohub.out` for errors. Startup errors tend to show in nohub.out, while runtime errors show up in logs in `/var/log/MATE/`.  
 Note: On Camera Pi, the pin that the temperature probe used to use has been damaged so w1 has been configured to use another pin.
 
-# Shutdown
+### Shutdown
 1. press ^C (control-C) in the webSocketServer.py terminal window
 2. close the browser
 3. press ^C (control-C) in the surface2020.py and motor2020 terminal windows

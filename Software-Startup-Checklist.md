@@ -5,7 +5,7 @@
 3. start up motor client in the ssh session -> `python3 ~/motor2020.py`
 4. ssh into camera pi in new terminal window -> `ssh pi@192.168.1.3` password: raspberry
 5. start up data collection in ssh session -> `/var/www/scripts/dataCollection.sh start`
-6. open a browser (not chromium)
+6. open a browser (not chromium?)
 7. in a new tab go to `192.168.1.3/dataSheet.html`
 8. in a new tab go to `192.168.1.3/status.html`
 9. if `192.168.1.3/status.html` does not display `Status: Running`, then do step 6 again

@@ -2,7 +2,7 @@ Welcome to the 2019-Project CISS-ROV wiki!
 
 Please write down notes and info about parts and electronics here as a reference for others.
 
-[Link to more documentation](https://cissrov.github.io/2020-Project/core/)
+[Link to more documentation](https://cissrov.github.io/2020-Project/)
 
 ### MATE-ROV plan  
 Software

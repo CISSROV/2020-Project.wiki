@@ -1,5 +1,9 @@
 ![](https://imgs.xkcd.com/comics/new_bug_2x.png)
 # Software
+
+
+## [New documentation link!](https://cissrov.github.io/2020-Project/)
+
 ### Motor Control Software
 Takes data from Xbox controllers and transfers it to motor pi. On motor pi the inputs are mixed into motor drive values which are written to the motors using pyfirmata.
 ### Sensor Data Software
